@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Chat Settings</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #f5f5f7;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #333;
+      margin-top: 0;
+      font-size: 24px;
+    }
+    label {
+      display: block;
+      margin-top: 20px;
+      margin-bottom: 8px;
+      color: #555;
+      font-weight: 500;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+    input:focus, select:focus {
+      outline: none;
+      border-color: #0078ff;
+    }
+    button {
+      margin-top: 20px;
+      background: #0078ff;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background: #005dc1;
+    }
+    .status {
+      margin-top: 15px;
+      padding: 10px;
+      border-radius: 6px;
+      display: none;
+    }
+    .status.success {
+      background: #d4edda;
+      color: #155724;
+      display: block;
+    }
+    .status.error {
+      background: #f8d7da;
+      color: #721c24;
+      display: block;
+    }
+    .info {
+      background: #e7f3ff;
+      padding: 15px;
+      border-radius: 6px;
+      margin-top: 20px;
+      font-size: 13px;
+      color: #004085;
+    }
+    .info a {
+      color: #0056b3;
+      text-decoration: none;
+    }
+    .info a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>AI Chat Settings</h1>
+
+    <label for="apiKey">Google Gemini API Key *</label>
+    <input type="password" id="apiKey" placeholder="AIza...">
+
+    <label for="model">Model</label>
+    <select id="model">
+      <option value="gemini-2.5-flash">Gemini 2.5 Flash (Recommended - Fast & Smart)</option>
+      <option value="gemini-2.5-flash-lite">Gemini 2.5 Flash Lite (Fastest & Cheapest)</option>
+      <option value="gemini-2.5-pro">Gemini 2.5 Pro (Most Advanced)</option>
+      <option value="gemini-2.0-flash">Gemini 2.0 Flash (Legacy)</option>
+    </select>
+
+    <button type="button" id="save">Save Settings</button>
+
+    <div id="status" class="status"></div>
+
+    <div class="info">
+      <strong>How to get a FREE API Key:</strong><br>
+      1. Go to <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a><br>
+      2. Sign in with your Google account<br>
+      3. Click "Create API Key"<br>
+      4. Copy and paste the key above<br>
+      <br>
+      <strong>Free Tier:</strong> 15 requests/minute, 1,500 requests/day - No credit card required!
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

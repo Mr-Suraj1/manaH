@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Chat - Free AI Assistant",
+  "version": "2.0",
+  "description": "Chat with Google's Gemini AI - Completely Free!",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Gemini Chat"
+  },
+  "options_page": "options.html"
+}
